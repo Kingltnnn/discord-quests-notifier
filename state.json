@@ -2034,10 +2034,10 @@
         },
         "assets": {
           "hero": "quests/1573283495755645048/1577006392622059540.jpg",
-          "hero_video": "quests/1573283495755645048/1577006769262297118_720.mp4",
+          "hero_video": "quests/1573283495755645048/1578443122164367470_720.mp4",
           "quest_bar_hero_blurhash": "IxgOEoS/m1h8d3ZnsMQGS44=",
           "quest_bar_hero": "quests/1573283495755645048/1577006392622059540.jpg",
-          "quest_bar_hero_video": "quests/1573283495755645048/1577006428202213437_720.mp4",
+          "quest_bar_hero_video": "quests/1573283495755645048/1578443018019545169_720.mp4",
           "game_tile": "PLACEHOLDER",
           "logotype": "PLACEHOLDER",
           "game_tile_light": "quests/1573283495755645048/1573290976712073266.jpg",
@@ -2109,12 +2109,12 @@
           "subtitle": "RE-Factor Headhunting is now live! Don’t miss your chance to recruit 6★ Operator Gilberta!"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiUkUtRmFjdG9yOiBHaWxiZXJ0YSIsImdhbWVfdGl0bGUiOiJBcmtuaWdodHM6IEVuZGZpZWxkIiwiZ2FtZV9wdWJsaXNoZXIiOiJHUllQSExJTkUiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NjExNTQzMDcxNzE4MTE0MDEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiQXJrbmlnaHRzOiBFbmRmaWVsZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMjVUMDQ6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wOFQwNDowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wN1QwNDowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MzI4MzQ5NTc1NTY0NTA0OC8xNTc3MDA2MzkyNjIyMDU5NTQwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MzI4MzQ5NTc1NTY0NTA0OC8xNTc3MDA2NzY5MjYyMjk3MTE4XzcyMC5tcDQifQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiUkUtRmFjdG9yOiBHaWxiZXJ0YSIsImdhbWVfdGl0bGUiOiJBcmtuaWdodHM6IEVuZGZpZWxkIiwiZ2FtZV9wdWJsaXNoZXIiOiJHUllQSExJTkUiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NjExNTQzMDcxNzE4MTE0MDEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiQXJrbmlnaHRzOiBFbmRmaWVsZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMjVUMDQ6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wOFQwNDowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wN1QwNDowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MzI4MzQ5NTc1NTY0NTA0OC8xNTc3MDA2MzkyNjIyMDU5NTQwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MzI4MzQ5NTc1NTY0NTA0OC8xNTc4NDQzMTIyMTY0MzY3NDcwXzcyMC5tcDQifQ==",
       "starts_at": "2026-11-25T04:00:00+00:00",
       "expires_at": "2026-12-08T04:00:00+00:00",
       "sent_at": "2026-11-25T16:33:59.667Z",
       "type": "updated",
-      "updated_at": "2026-12-01T05:20:56.848Z"
+      "updated_at": "2026-12-04T22:16:11.181Z"
     },
     "1574926639333122220": {
       "id": "1574926639333122220",
@@ -2690,7 +2690,90 @@
       "expires_at": "2027-01-04T01:00:00+00:00",
       "sent_at": "2026-12-04T03:46:27.054Z",
       "type": "new"
+    },
+    "1557221926944899082": {
+      "id": "1557221926944899082",
+      "config": {
+        "id": "1557221926944899082",
+        "config_version": 2,
+        "starts_at": "2026-12-04T17:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://hoyo.link/TfThzIDP7",
+          "id": "1555078804370890823",
+          "name": "Petit Planet"
+        },
+        "assets": {
+          "hero": "quests/1557221926944899082/1574250766758314004.jpg",
+          "quest_bar_hero_blurhash": "WscJHIIJtIqJV3Zkm3cDcKcBKA==",
+          "quest_bar_hero": "quests/1557221926944899082/1574250766636548278.jpg",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1557221926944899082/1574250766728831046.png",
+          "game_tile_dark": "quests/1557221926944899082/1574250766728831046.png",
+          "logotype_light": "quests/1557221926944899082/1574250768288981063.png",
+          "logotype_dark": "quests/1557221926944899082/1574250766657523803.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Petit Planet Official Launch",
+          "game_title": "Petit Planet",
+          "game_publisher": "HoYoverse"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1555078804370890823"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://hoyo.link/TfThzIDP7",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiUGV0aXQgUGxhbmV0IE9mZmljaWFsIExhdW5jaCIsImdhbWVfdGl0bGUiOiJQZXRpdCBQbGFuZXQiLCJnYW1lX3B1Ymxpc2hlciI6IkhvWW92ZXJzZSIsImFwcGxpY2F0aW9uX2lkIjoiMTU1NTA3ODgwNDM3MDg5MDgyMyIsImFwcGxpY2F0aW9uX25hbWUiOiJQZXRpdCBQbGFuZXQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA0VDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU3MjIxOTI2OTQ0ODk5MDgyLzE1NzQyNTA3NjY3NTgzMTQwMDQuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-04T17:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-04T22:16:09.680Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-04T14:09:48.317Z"
+  "last_check": "2026-12-04T22:16:12.284Z"
 }

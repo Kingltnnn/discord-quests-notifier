@@ -1,669 +1,5 @@
 {
   "quests": {
-    "1552893313500184617": {
-      "id": "1552893313500184617",
-      "config": {
-        "id": "1552893313500184617",
-        "config_version": 2,
-        "starts_at": "2026-10-16T17:00:00+00:00",
-        "expires_at": "2026-11-07T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.callofduty.com/playnow/modernwarfare4",
-          "id": "1511443377927880775",
-          "name": "Call of Duty: Modern Warfare 4"
-        },
-        "assets": {
-          "hero": "quests/1552893313500184617/1559713299635904542.jpg",
-          "hero_video": "quests/1552893313500184617/1559713399598751744_720.mp4",
-          "quest_bar_hero_blurhash": "ThgKCoIJ2WWshJhnBlOLIEY=",
-          "quest_bar_hero": "quests/1552893313500184617/1559713299635904542.jpg",
-          "quest_bar_hero_video": "quests/1552893313500184617/1559713411254976584_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1552893313500184617/1559715882924511252.png",
-          "game_tile_dark": "quests/1552893313500184617/1559715885319594065.png",
-          "logotype_light": "quests/1552893313500184617/1559715883348271144.png",
-          "logotype_dark": "quests/1552893313500184617/1559715883142746112.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Call of Duty: Modern Warfare 4",
-          "game_title": "Call of Duty: Modern Warfare 4",
-          "game_publisher": "Activision"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ]
-            },
-            "PLAY_ON_XBOX": {
-              "type": "PLAY_ON_XBOX",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ],
-              "external_ids": [
-                "1680003655",
-                "2001700854"
-              ]
-            },
-            "PLAY_ON_PLAYSTATION": {
-              "type": "PLAY_ON_PLAYSTATION",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ],
-              "external_ids": [
-                "CUSA34030_00",
-                "CUSA53710_00",
-                "CUSA23827_00",
-                "PPSA24265_00",
-                "PPSA24264_00",
-                "PPSA28781_00",
-                "PPSA24263_00",
-                "PPSA07952_00",
-                "PPSA07953_00",
-                "PPSA24266_00",
-                "PPSA07950_00",
-                "CUSA53713_00",
-                "PPSA01649_00",
-                "CUSA53714_00",
-                "CUSA53711_00",
-                "CUSA34031_00",
-                "CUSA53712_00",
-                "CUSA34032_00",
-                "CUSA34029_00",
-                "PPSA07951_00"
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 1,
-              "sku_id": "1552893313500184618",
-              "asset": "quests/1552893313500184617/1559719027407069194.jpg",
-              "asset_video": null,
-              "messages": {
-                "name": "Exclusive Calling Card",
-                "name_with_article": "an Exclusive Calling Card",
-                "redemption_instructions_by_platform": {
-                  "0": "Redeem your code for an exclusive Calling Card at callofduty.com/redeem."
-                }
-              },
-              "approximate_count": null,
-              "redemption_link": "http://callofduty.com/promotions/redeemcode"
-            }
-          ],
-          "rewards_expire_at": "2026-12-07T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.callofduty.com/playnow/modernwarfare4",
-          "button_label": "Phát Ngay",
-          "subtitle": "Witness the epic conclusion. Pre-Order digitally and play Campaign Early Access now."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQ2FsbCBvZiBEdXR5OiBNb2Rlcm4gV2FyZmFyZSA0IiwiZ2FtZV90aXRsZSI6IkNhbGwgb2YgRHV0eTogTW9kZXJuIFdhcmZhcmUgNCIsImdhbWVfcHVibGlzaGVyIjoiQWN0aXZpc2lvbiIsImFwcGxpY2F0aW9uX2lkIjoiMTUxMTQ0MzM3NzkyNzg4MDc3NSIsImFwcGxpY2F0aW9uX25hbWUiOiJDYWxsIG9mIER1dHk6IE1vZGVybiBXYXJmYXJlIDQiLCJzdGFydHNfYXQiOiIyMDI2LTEwLTE2VDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTUyODkzMzEzNTAwMTg0NjE3LzE1NTk3MTMyOTk2MzU5MDQ1NDIuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTUyODkzMzEzNTAwMTg0NjE3LzE1NTk3MTMzOTk1OTg3NTE3NDRfNzIwLm1wNCJ9",
-      "starts_at": "2026-10-16T17:00:00+00:00",
-      "expires_at": "2026-12-07T01:00:00+00:00",
-      "sent_at": "2026-10-16T18:32:51.415Z",
-      "type": "new"
-    },
-    "1554689886835966094": {
-      "id": "1554689886835966094",
-      "config": {
-        "id": "1554689886835966094",
-        "config_version": 2,
-        "starts_at": "2026-10-19T07:00:00+00:00",
-        "expires_at": "2026-11-07T07:59:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://store.steampowered.com/app/3564740/480?utm_source=DiscordOrbs",
-          "id": "1437509662303059998",
-          "name": "Where Winds Meet"
-        },
-        "assets": {
-          "hero": "quests/1554689886835966094/1559383761463017592.jpg",
-          "hero_video": "quests/1554689886835966094/1559383960960639086_720.mp4",
-          "quest_bar_hero_blurhash": "z/cFDIJTiJjyOJh6eDqC4DoHuw==",
-          "quest_bar_hero": "quests/1554689886835966094/1559383737719062609.jpg",
-          "quest_bar_hero_video": "quests/1554689886835966094/1559383843721584760_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1527502945875263548/1527507273658667068.png",
-          "game_tile_dark": "quests/1527502945875263548/1527507273658667068.png",
-          "logotype_light": "quests/1527502945875263548/1527507273570848781.png",
-          "logotype_dark": "quests/1527502945875263548/1527507273570848781.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Bản 2.3 Hải Đại Bằng Lai",
-          "game_title": "Where Winds Meet",
-          "game_publisher": "NETEASE"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1437509662303059998"
-                }
-              ]
-            },
-            "PLAY_ON_PLAYSTATION": {
-              "type": "PLAY_ON_PLAYSTATION",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1437509662303059998"
-                }
-              ],
-              "external_ids": [
-                "PPSA23355_00"
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-07T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://store.steampowered.com/app/3564740/480?utm_source=DiscordOrbs",
-          "button_label": "Phát Ngay"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQuG6o24gMi4zIEjhuqNpIMSQ4bqhaSBC4bqxbmcgTGFpIiwiZ2FtZV90aXRsZSI6IldoZXJlIFdpbmRzIE1lZXQiLCJnYW1lX3B1Ymxpc2hlciI6Ik5FVEVBU0UiLCJhcHBsaWNhdGlvbl9pZCI6IjE0Mzc1MDk2NjIzMDMwNTk5OTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiV2hlcmUgV2luZHMgTWVldCIsInN0YXJ0c19hdCI6IjIwMjYtMTAtMTlUMDc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0wN1QwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTUsNDRdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDY4OTg4NjgzNTk2NjA5NC8xNTU5MzgzNzYxNDYzMDE3NTkyLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU1NDY4OTg4NjgzNTk2NjA5NC8xNTU5MzgzOTYwOTYwNjM5MDg2XzcyMC5tcDQifQ==",
-      "starts_at": "2026-10-19T07:00:00+00:00",
-      "expires_at": "2026-12-07T07:59:00+00:00",
-      "sent_at": "2026-10-19T08:19:24.992Z",
-      "type": "new"
-    },
-    "1553157223117496330": {
-      "id": "1553157223117496330",
-      "config": {
-        "id": "1553157223117496330",
-        "config_version": 2,
-        "starts_at": "2026-10-22T17:00:00+00:00",
-        "expires_at": "2026-11-08T01:00:00+00:00",
-        "features": [
-          26,
-          15
-        ],
-        "application": {
-          "link": "https://www.firefox.com/?utm_medium=paidvideo&utm_source=discord&utm_campaign=nova&utm_content=playquest",
-          "id": "1491208267928703226",
-          "name": "Firefox"
-        },
-        "assets": {
-          "hero": "quests/1553157223117496330/1560448151926734868.jpg",
-          "hero_video": "quests/1553157223117496330/1560448170260172800_720.mp4",
-          "quest_bar_hero_blurhash": "WzcSCoT2eGh2iIl4ep5Af2Y=",
-          "quest_bar_hero": "quests/1553157223117496330/1560448151926734868.jpg",
-          "quest_bar_hero_video": "quests/1553157223117496330/1560448170260172800_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1553157223117496330/1559690577132654612.png",
-          "game_tile_dark": "quests/1553157223117496330/1559690577132654612.png",
-          "logotype_light": "quests/1553157223117496330/1559690602961182780.png",
-          "logotype_dark": "quests/1553157223117496330/1559690603443257415.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Firefox Browser",
-          "game_title": "the latest Firefox Browser",
-          "game_publisher": "Mozilla"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1491208267928703226"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-08T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.firefox.com/?utm_medium=paidvideo&utm_source=discord&utm_campaign=nova&utm_content=playquest",
-          "button_label": "Tải xuống",
-          "subtitle": "Try Firefox today"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiRmlyZWZveCBCcm93c2VyIiwiZ2FtZV90aXRsZSI6InRoZSBsYXRlc3QgRmlyZWZveCBCcm93c2VyIiwiZ2FtZV9wdWJsaXNoZXIiOiJNb3ppbGxhIiwiYXBwbGljYXRpb25faWQiOiIxNDkxMjA4MjY3OTI4NzAzMjI2IiwiYXBwbGljYXRpb25fbmFtZSI6IkZpcmVmb3giLCJzdGFydHNfYXQiOiIyMDI2LTEwLTIyVDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMDhUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMDhUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1LDI2XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTUzMTU3MjIzMTE3NDk2MzMwLzE1NjA0NDgxNTE5MjY3MzQ4NjguanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTUzMTU3MjIzMTE3NDk2MzMwLzE1NjA0NDgxNzAyNjAxNzI4MDBfNzIwLm1wNCJ9",
-      "starts_at": "2026-10-22T17:00:00+00:00",
-      "expires_at": "2026-12-08T01:00:00+00:00",
-      "sent_at": "2026-10-22T18:58:58.195Z",
-      "type": "new"
-    },
-    "1552895954753945620": {
-      "id": "1552895954753945620",
-      "config": {
-        "id": "1552895954753945620",
-        "config_version": 2,
-        "starts_at": "2026-10-23T16:15:00+00:00",
-        "expires_at": "2026-11-07T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.callofduty.com/playnow/modernwarfare4",
-          "id": "1511443377927880775",
-          "name": "Call of Duty: Modern Warfare 4"
-        },
-        "assets": {
-          "hero": "quests/1552895954753945620/1562258909522300978.jpg",
-          "hero_video": "quests/1552895954753945620/1562259114036305920_720.mp4",
-          "quest_bar_hero_blurhash": "k+cFCoLQdciHhbeGZ3lwhQg=",
-          "quest_bar_hero": "quests/1552895954753945620/1562258909522300978.jpg",
-          "quest_bar_hero_video": "quests/1552895954753945620/1562258933308063885_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1552895954753945620/1562258716068417567.png",
-          "game_tile_dark": "quests/1552895954753945620/1562258715908771930.png",
-          "logotype_light": "quests/1552895954753945620/1562258132917297152.png",
-          "logotype_dark": "quests/1552895954753945620/1562258132225228810.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Call of Duty: Modern Warfare 4",
-          "game_title": "Call of Duty: Modern Warfare 4",
-          "game_publisher": "Activision"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ]
-            },
-            "PLAY_ON_XBOX": {
-              "type": "PLAY_ON_XBOX",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ],
-              "external_ids": [
-                "1680003655",
-                "2001700854"
-              ]
-            },
-            "PLAY_ON_PLAYSTATION": {
-              "type": "PLAY_ON_PLAYSTATION",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ],
-              "external_ids": [
-                "PPSA07950_00",
-                "PPSA28781_00",
-                "PPSA07951_00",
-                "CUSA34029_00",
-                "CUSA23827_00",
-                "PPSA24265_00",
-                "PPSA24266_00",
-                "PPSA01649_00",
-                "PPSA07953_00",
-                "PPSA24263_00",
-                "CUSA53714_00",
-                "CUSA53712_00",
-                "CUSA34032_00",
-                "CUSA34030_00",
-                "CUSA53710_00",
-                "CUSA53713_00",
-                "CUSA53711_00",
-                "CUSA34031_00",
-                "PPSA07952_00",
-                "PPSA24264_00"
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-07T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.callofduty.com/playnow/modernwarfare4",
-          "button_label": "Phát Ngay",
-          "subtitle": "Cross the line"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQ2FsbCBvZiBEdXR5OiBNb2Rlcm4gV2FyZmFyZSA0IiwiZ2FtZV90aXRsZSI6IkNhbGwgb2YgRHV0eTogTW9kZXJuIFdhcmZhcmUgNCIsImdhbWVfcHVibGlzaGVyIjoiQWN0aXZpc2lvbiIsImFwcGxpY2F0aW9uX2lkIjoiMTUxMTQ0MzM3NzkyNzg4MDc3NSIsImFwcGxpY2F0aW9uX25hbWUiOiJDYWxsIG9mIER1dHk6IE1vZGVybiBXYXJmYXJlIDQiLCJzdGFydHNfYXQiOiIyMDI2LTEwLTIzVDE2OjE1OjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIiwiUGxheVN0YXRpb24iLCJYYm94Il0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9LHsia2V5IjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInR5cGUiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidGFyZ2V0Ijo5MDB9LHsia2V5IjoiUExBWV9PTl9YQk9YIiwidHlwZSI6IlBMQVlfT05fWEJPWCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1Mjg5NTk1NDc1Mzk0NTYyMC8xNTYyMjU4OTA5NTIyMzAwOTc4LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU1Mjg5NTk1NDc1Mzk0NTYyMC8xNTYyMjU5MTE0MDM2MzA1OTIwXzcyMC5tcDQifQ==",
-      "starts_at": "2026-10-23T16:15:00+00:00",
-      "expires_at": "2026-12-07T01:00:00+00:00",
-      "sent_at": "2026-10-23T18:48:46.538Z",
-      "type": "new"
-    },
-    "1552895020724527125": {
-      "id": "1552895020724527125",
-      "config": {
-        "id": "1552895020724527125",
-        "config_version": 2,
-        "starts_at": "2026-10-23T16:15:00+00:00",
-        "expires_at": "2026-11-07T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.callofduty.com/playnow/modernwarfare4",
-          "id": "1511443377927880775",
-          "name": "Call of Duty: Modern Warfare 4"
-        },
-        "assets": {
-          "hero": "quests/1552895020724527125/1562256208717414440.jpg",
-          "hero_video": "quests/1552895020724527125/1562256423583350824_720.mp4",
-          "quest_bar_hero_blurhash": "ihgGCoArAnGLdKupH34J2ak=",
-          "quest_bar_hero": "quests/1552895020724527125/1562256208717414440.jpg",
-          "quest_bar_hero_video": "quests/1552895020724527125/1562256251629346846_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1552895020724527125/1559719512566276217.png",
-          "game_tile_dark": "quests/1552895020724527125/1559719512180391966.png",
-          "logotype_light": "quests/1552895020724527125/1559719512167682098.png",
-          "logotype_dark": "quests/1552895020724527125/1559719512167682128.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Call of Duty: Modern Warfare 4",
-          "game_title": "Call of Duty: Modern Warfare 4",
-          "game_publisher": "Activision"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ]
-            },
-            "PLAY_ON_XBOX": {
-              "type": "PLAY_ON_XBOX",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ],
-              "external_ids": [
-                "1680003655",
-                "2001700854"
-              ]
-            },
-            "PLAY_ON_PLAYSTATION": {
-              "type": "PLAY_ON_PLAYSTATION",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1511443377927880775"
-                }
-              ],
-              "external_ids": [
-                "PPSA07950_00",
-                "PPSA28781_00",
-                "PPSA07951_00",
-                "CUSA34029_00",
-                "CUSA23827_00",
-                "PPSA24265_00",
-                "PPSA24266_00",
-                "PPSA01649_00",
-                "PPSA07953_00",
-                "PPSA24263_00",
-                "CUSA53714_00",
-                "CUSA34032_00",
-                "CUSA53712_00",
-                "CUSA34030_00",
-                "CUSA53710_00",
-                "CUSA53713_00",
-                "CUSA53711_00",
-                "CUSA34031_00",
-                "PPSA07952_00",
-                "PPSA24264_00"
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 1,
-              "sku_id": "1552893313500184618",
-              "asset": "quests/1552895020724527125/1559719416478957589.jpg",
-              "asset_video": null,
-              "messages": {
-                "name": "15m 2XP Token",
-                "name_with_article": "A 15m 2XP Token",
-                "redemption_instructions_by_platform": {
-                  "0": "Redeem your code for your 2XP Token at callofduty.com/redeem."
-                }
-              },
-              "approximate_count": null,
-              "redemption_link": "http://callofduty.com/promotions/redeemcode"
-            }
-          ],
-          "rewards_expire_at": "2026-12-07T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.callofduty.com/playnow/modernwarfare4",
-          "button_label": "Phát Ngay",
-          "subtitle": "Hold the line"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQ2FsbCBvZiBEdXR5OiBNb2Rlcm4gV2FyZmFyZSA0IiwiZ2FtZV90aXRsZSI6IkNhbGwgb2YgRHV0eTogTW9kZXJuIFdhcmZhcmUgNCIsImdhbWVfcHVibGlzaGVyIjoiQWN0aXZpc2lvbiIsImFwcGxpY2F0aW9uX2lkIjoiMTUxMTQ0MzM3NzkyNzg4MDc3NSIsImFwcGxpY2F0aW9uX25hbWUiOiJDYWxsIG9mIER1dHk6IE1vZGVybiBXYXJmYXJlIDQiLCJzdGFydHNfYXQiOiIyMDI2LTEwLTIzVDE2OjE1OjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTUyODk1MDIwNzI0NTI3MTI1LzE1NjIyNTYyMDg3MTc0MTQ0NDAuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTUyODk1MDIwNzI0NTI3MTI1LzE1NjIyNTY0MjM1ODMzNTA4MjRfNzIwLm1wNCJ9",
-      "starts_at": "2026-10-23T16:15:00+00:00",
-      "expires_at": "2026-12-07T01:00:00+00:00",
-      "sent_at": "2026-10-23T18:48:48.123Z",
-      "type": "new"
-    },
-    "1564651257845780511": {
-      "id": "1564651257845780511",
-      "config": {
-        "id": "1564651257845780511",
-        "config_version": 2,
-        "starts_at": "2026-10-28T16:00:00+00:00",
-        "expires_at": "2026-11-07T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/games/79546208627805/99-Nights-in-the-Forest?gsrbx=1&ad_name=72LX13LT",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1564651257845780511/1564653179495514183.jpg",
-          "hero_video": "quests/1564651257845780511/1564653233157177385_720.mp4",
-          "quest_bar_hero_blurhash": "T6cFEogEKIhlt4dlrnCXT0o=",
-          "quest_bar_hero": "quests/1564651257845780511/1564653179495514183.jpg",
-          "quest_bar_hero_video": "quests/1564651257845780511/1564653233157177385_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
-          "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
-          "logotype_light": "quests/1564651257845780511/1564652880726724628.png",
-          "logotype_dark": "quests/1564651257845780511/1564652547610779739.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "99 Nights in the Forest",
-          "game_title": "99 Nights in the Forest on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-07T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/games/79546208627805/99-Nights-in-the-Forest?gsrbx=1&ad_name=72LX13LT",
-          "button_label": "Phát Ngay"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiOTkgTmlnaHRzIGluIHRoZSBGb3Jlc3QiLCJnYW1lX3RpdGxlIjoiOTkgTmlnaHRzIGluIHRoZSBGb3Jlc3Qgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTEwLTI4VDE2OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTEtMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjYtMTItMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTY0NjUxMjU3ODQ1NzgwNTExLzE1NjQ2NTMxNzk0OTU1MTQxODMuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTY0NjUxMjU3ODQ1NzgwNTExLzE1NjQ2NTMyMzMxNTcxNzczODVfNzIwLm1wNCJ9",
-      "starts_at": "2026-10-28T16:00:00+00:00",
-      "expires_at": "2026-12-07T01:00:00+00:00",
-      "sent_at": "2026-10-28T17:42:58.253Z",
-      "type": "new"
-    },
     "1565590271301779568": {
       "id": "1565590271301779568",
       "config": {
@@ -1750,191 +1086,6 @@
       "sent_at": "2026-11-23T23:08:29.574Z",
       "type": "new"
     },
-    "1562498875032473711": {
-      "id": "1562498875032473711",
-      "config": {
-        "id": "1562498875032473711",
-        "config_version": 2,
-        "starts_at": "2026-11-23T18:00:00+00:00",
-        "expires_at": "2026-12-08T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.eveonline.com/?utm_source=discord&utm_medium=cpm&utm_campaign=cn:ww_lg:en_mg:1_pd:1_cd:play-quest-231126_cs:general_ct:video_tg:homepage_br:eve",
-          "id": "363413402300710912",
-          "name": "EVE Online"
-        },
-        "assets": {
-          "hero": "quests/1562498875032473711/1577366140282216533.jpg",
-          "hero_video": "quests/1562498875032473711/1577366220682956882_720.mp4",
-          "quest_bar_hero_blurhash": "UxgOFIZ4eXZ/h3d3iHhfeveVaA==",
-          "quest_bar_hero": "quests/1562498875032473711/1577366140282216533.jpg",
-          "quest_bar_hero_video": "quests/1562498875032473711/1577366220682956882_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1562498875032473711/1570954685542703155.png",
-          "game_tile_dark": "quests/1562498875032473711/1571906222263631935.png",
-          "logotype_light": "quests/1562498875032473711/1570954801552953424.png",
-          "logotype_dark": "quests/1562498875032473711/1571906307819184188.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "EVE Online",
-          "game_title": "EVE Online",
-          "game_publisher": "Fenris Creations"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363413402300710912"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2027-01-07T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.eveonline.com/?utm_source=discord&utm_medium=cpm&utm_campaign=cn:ww_lg:en_mg:1_pd:1_cd:play-quest-231126_cs:general_ct:video_tg:homepage_br:eve",
-          "button_label": "Phát Ngay"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiRVZFIE9ubGluZSIsImdhbWVfdGl0bGUiOiJFVkUgT25saW5lIiwiZ2FtZV9wdWJsaXNoZXIiOiJGZW5yaXMgQ3JlYXRpb25zIiwiYXBwbGljYXRpb25faWQiOiIzNjM0MTM0MDIzMDA3MTA5MTIiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRVZFIE9ubGluZSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMjNUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wOFQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wN1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjI0OTg4NzUwMzI0NzM3MTEvMTU3NzM2NjE0MDI4MjIxNjUzMy5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NjI0OTg4NzUwMzI0NzM3MTEvMTU3NzM2NjIyMDY4Mjk1Njg4Ml83MjAubXA0In0=",
-      "starts_at": "2026-11-23T18:00:00+00:00",
-      "expires_at": "2026-12-08T01:00:00+00:00",
-      "sent_at": "2026-11-23T23:08:30.952Z",
-      "type": "updated",
-      "updated_at": "2026-12-02T00:49:02.387Z"
-    },
-    "1573283495755645048": {
-      "id": "1573283495755645048",
-      "config": {
-        "id": "1573283495755645048",
-        "config_version": 2,
-        "starts_at": "2026-11-25T04:00:00+00:00",
-        "expires_at": "2026-12-08T04:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://akendfield.gryphline.com/d27t/V1D7DPQ1",
-          "id": "1461154307171811401",
-          "name": "Arknights: Endfield"
-        },
-        "assets": {
-          "hero": "quests/1573283495755645048/1577006392622059540.jpg",
-          "hero_video": "quests/1573283495755645048/1578443122164367470_720.mp4",
-          "quest_bar_hero_blurhash": "IxgOEoS/m1h8d3ZnsMQGS44=",
-          "quest_bar_hero": "quests/1573283495755645048/1577006392622059540.jpg",
-          "quest_bar_hero_video": "quests/1573283495755645048/1578443018019545169_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1573283495755645048/1573290976712073266.jpg",
-          "game_tile_dark": "quests/1573283495755645048/1573290976712073266.jpg",
-          "logotype_light": "quests/1573283495755645048/1573291019548753981.png",
-          "logotype_dark": "quests/1573283495755645048/1573291019598827551.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "RE-Factor: Gilberta",
-          "game_title": "Arknights: Endfield",
-          "game_publisher": "GRYPHLINE"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1461154307171811401"
-                }
-              ]
-            },
-            "PLAY_ON_PLAYSTATION": {
-              "type": "PLAY_ON_PLAYSTATION",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1461154307171811401"
-                }
-              ],
-              "external_ids": [
-                "PPSA18538_00"
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2027-01-07T04:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://akendfield.gryphline.com/d27t/V1D7DPQ1",
-          "button_label": "Phát Ngay",
-          "subtitle": "RE-Factor Headhunting is now live! Don’t miss your chance to recruit 6★ Operator Gilberta!"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiUkUtRmFjdG9yOiBHaWxiZXJ0YSIsImdhbWVfdGl0bGUiOiJBcmtuaWdodHM6IEVuZGZpZWxkIiwiZ2FtZV9wdWJsaXNoZXIiOiJHUllQSExJTkUiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NjExNTQzMDcxNzE4MTE0MDEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiQXJrbmlnaHRzOiBFbmRmaWVsZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMjVUMDQ6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wOFQwNDowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wN1QwNDowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MzI4MzQ5NTc1NTY0NTA0OC8xNTc3MDA2MzkyNjIyMDU5NTQwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MzI4MzQ5NTc1NTY0NTA0OC8xNTc4NDQzMTIyMTY0MzY3NDcwXzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-25T04:00:00+00:00",
-      "expires_at": "2026-12-08T04:00:00+00:00",
-      "sent_at": "2026-11-25T16:33:59.667Z",
-      "type": "updated",
-      "updated_at": "2026-12-04T22:16:11.181Z"
-    },
     "1574926639333122220": {
       "id": "1574926639333122220",
       "config": {
@@ -2789,7 +1940,207 @@
       "expires_at": "2027-01-17T01:00:00+00:00",
       "sent_at": "2026-12-06T22:14:12.395Z",
       "type": "new"
+    },
+    "1579504872821362799": {
+      "id": "1579504872821362799",
+      "config": {
+        "id": "1579504872821362799",
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://osrs.runescape.com/download",
+          "id": "1180205756998488064",
+          "name": "Old School RuneScape"
+        },
+        "assets": {
+          "hero": "quests/1579504872821362799/1579512738538070109.jpg",
+          "hero_video": "quests/1579504872821362799/1579512982843424869_720.mp4",
+          "quest_bar_hero_blurhash": "DygOFIYIt2mIdoiFeXf1dItPlg==",
+          "quest_bar_hero": "quests/1579504872821362799/1579512460925345874.jpg",
+          "quest_bar_hero_video": "quests/1579504872821362799/1579512982843424869_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1579504872821362799/1579512277709627432.png",
+          "game_tile_dark": "quests/1579504872821362799/1579512277709627432.png",
+          "logotype_light": "quests/1579504872821362799/1579512350359289896.png",
+          "logotype_dark": "quests/1579504872821362799/1579512350359289896.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Old School Runescape",
+          "game_title": "Old School Runescape",
+          "game_publisher": "JAGEX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1180205756998488064"
+                },
+                {
+                  "id": "1162151882039504916"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1579611434147512330",
+              "asset": "quests/1579504872821362799/1579611665702592542.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Gnome Child Avatar Decoration",
+                "name_with_article": "a Gnome Child Avatar Decoration",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-03-02T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://osrs.runescape.com/download",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3RpdGxlIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3B1Ymxpc2hlciI6IkpBR0VYIiwiYXBwbGljYXRpb25faWQiOiIxMTgwMjA1NzU2OTk4NDg4MDY0IiwiYXBwbGljYXRpb25fbmFtZSI6Ik9sZCBTY2hvb2wgUnVuZVNjYXBlIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAxVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTMxVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6bnVsbCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc5NTA0ODcyODIxMzYyNzk5LzE1Nzk1MTI3Mzg1MzgwNzAxMDkuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTc5NTA0ODcyODIxMzYyNzk5LzE1Nzk1MTI5ODI4NDM0MjQ4NjlfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-08T21:01:56.999Z",
+      "type": "new"
+    },
+    "1572737590057242896": {
+      "id": "1572737590057242896",
+      "config": {
+        "id": "1572737590057242896",
+        "config_version": 2,
+        "starts_at": "2026-12-08T20:00:00+00:00",
+        "expires_at": "2026-12-15T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://store.steampowered.com/app/3065800/Marathon/?utm_source=discord&utm_campaign=paidmediamarathon_symbiosis&utm_medium=playquest&utm_content=openweek_symbiosis_global",
+          "id": "1451409609632911453",
+          "name": "Marathon"
+        },
+        "assets": {
+          "hero": "quests/1572737590057242896/1577007173496602735.jpg",
+          "quest_bar_hero_blurhash": "G1cODIaEVmZviXWHh4rynGz6hw==",
+          "quest_bar_hero": "quests/1572737590057242896/1577007172804677793.jpg",
+          "quest_bar_hero_video": "quests/1572737590057242896/1577007319181566056_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1572737590057242896/1577007172632445059.png",
+          "game_tile_dark": "quests/1572737590057242896/1577007172758274129.png",
+          "logotype_light": "quests/1572737590057242896/1577007172632445058.png",
+          "logotype_dark": "quests/1572737590057242896/1577007172720660664.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Marathon Open Play Week",
+          "game_title": "Marathon",
+          "game_publisher": "Bungie"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1451409609632911453"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1451409609632911453"
+                }
+              ],
+              "external_ids": [
+                "144389848",
+                "1921177861"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1451409609632911453"
+                }
+              ],
+              "external_ids": [
+                "PPSA24487_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-14T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://store.steampowered.com/app/3065800/Marathon/?utm_source=discord&utm_campaign=paidmediamarathon_symbiosis&utm_medium=playquest&utm_content=openweek_symbiosis_global",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiTWFyYXRob24gT3BlbiBQbGF5IFdlZWsiLCJnYW1lX3RpdGxlIjoiTWFyYXRob24iLCJnYW1lX3B1Ymxpc2hlciI6IkJ1bmdpZSIsImFwcGxpY2F0aW9uX2lkIjoiMTQ1MTQwOTYwOTYzMjkxMTQ1MyIsImFwcGxpY2F0aW9uX25hbWUiOiJNYXJhdGhvbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDhUMjA6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0xNVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0xNFQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyNzM3NTkwMDU3MjQyODk2LzE1NzcwMDcxNzM0OTY2MDI3MzUuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-08T20:00:00+00:00",
+      "expires_at": "2027-01-14T01:00:00+00:00",
+      "sent_at": "2026-12-08T21:01:58.330Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-08T06:00:26.752Z"
+  "last_check": "2026-12-08T21:01:59.435Z"
 }

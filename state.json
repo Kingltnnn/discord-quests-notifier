@@ -84,91 +84,6 @@
       "sent_at": "2026-11-05T01:13:20.136Z",
       "type": "new"
     },
-    "1567679380166156430": {
-      "id": "1567679380166156430",
-      "config": {
-        "id": "1567679380166156430",
-        "config_version": 2,
-        "starts_at": "2026-11-06T18:00:00+00:00",
-        "expires_at": "2026-11-16T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1567679380166156430/1567680260659748964.jpg",
-          "hero_video": "quests/1567679380166156430/1567680322848694384_720.mp4",
-          "quest_bar_hero_blurhash": "XQcKOoirBAWzaSZpYLgGdXs=",
-          "quest_bar_hero": "quests/1567679380166156430/1567680260659748964.jpg",
-          "quest_bar_hero_video": "quests/1567679380166156430/1567680322848694384_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
-          "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
-          "logotype_light": "quests/1567679380166156430/1567680260676255856.png",
-          "logotype_dark": "quests/1567679380166156430/1567680260676255856.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Basketball Zero",
-          "game_title": "Basketball Zero on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-16T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/games/130739873848552/Basketball-Zero?gsrbx=1&ad_name=QN1F2AFG",
-          "button_label": "Phát Ngay"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQmFza2V0YmFsbCBaZXJvIiwiZ2FtZV90aXRsZSI6IkJhc2tldGJhbGwgWmVybyBvbiBSb2Jsb3giLCJnYW1lX3B1Ymxpc2hlciI6IlJPQkxPWCIsImFwcGxpY2F0aW9uX2lkIjoiMzYzNDQ1NTg5MjQ3MTMxNjY4IiwiYXBwbGljYXRpb25fbmFtZSI6IlJvYmxveCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDZUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xNlQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1Njc2NzkzODAxNjYxNTY0MzAvMTU2NzY4MDI2MDY1OTc0ODk2NC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1Njc2NzkzODAxNjYxNTY0MzAvMTU2NzY4MDMyMjg0ODY5NDM4NF83MjAubXA0In0=",
-      "starts_at": "2026-11-06T18:00:00+00:00",
-      "expires_at": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-11-06T18:43:45.057Z",
-      "type": "new"
-    },
     "1565824572396277880": {
       "id": "1565824572396277880",
       "config": {
@@ -3058,7 +2973,235 @@
       "expires_at": "2027-01-31T01:00:00+00:00",
       "sent_at": "2026-12-14T18:15:48.880Z",
       "type": "new"
+    },
+    "1580249693173063741": {
+      "id": "1580249693173063741",
+      "config": {
+        "id": "1580249693173063741",
+        "config_version": 2,
+        "starts_at": "2026-12-15T17:00:00+00:00",
+        "expires_at": "2026-12-22T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://app.adjust.com/20nmb944?redirect=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1449850%2FYuGiOh_Master_Duel%2F",
+          "id": "1140238527980916757",
+          "name": "Yu-Gi-Oh!  Master Duel"
+        },
+        "assets": {
+          "hero": "quests/1580249693173063741/1580255953746399242.jpg",
+          "hero_video": "quests/1580249693173063741/1580255981215023195_720.mp4",
+          "quest_bar_hero_blurhash": "VVcKDIYDV4p6hpeRiZYxXwJoJw==",
+          "quest_bar_hero": "quests/1580249693173063741/1580255658329243768.jpg",
+          "quest_bar_hero_video": "quests/1580249693173063741/1580255788679569438_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1580249693173063741/1580255488241836042.png",
+          "game_tile_dark": "quests/1580249693173063741/1580255488241836042.png",
+          "logotype_light": "quests/1580249693173063741/1580557952383983686.png",
+          "logotype_dark": "quests/1580249693173063741/1580557952383983686.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Yu-Gi-Oh! - Dark Burning Attack",
+          "game_title": "Yu-Gi-Oh! MASTER DUEL",
+          "game_publisher": "Konami Digital Entertainment"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1140238527980916757"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1140238527980916757"
+                }
+              ],
+              "external_ids": [
+                "111111111111111111"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1140238527980916757"
+                }
+              ],
+              "external_ids": [
+                "111111111111111111"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1581073039221723307",
+              "asset": "quests/1580249693173063741/1581073211800686622.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Dark Burning Attack Avatar Decoration",
+                "name_with_article": "a Dark Burning Attack Avatar Decoration",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-02-21T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://app.adjust.com/20nmb944?redirect=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1449850%2FYuGiOh_Master_Duel%2F",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiWXUtR2ktT2ghIC0gRGFyayBCdXJuaW5nIEF0dGFjayIsImdhbWVfdGl0bGUiOiJZdS1HaS1PaCEgTUFTVEVSIERVRUwiLCJnYW1lX3B1Ymxpc2hlciI6IktvbmFtaSBEaWdpdGFsIEVudGVydGFpbm1lbnQiLCJhcHBsaWNhdGlvbl9pZCI6IjExNDAyMzg1Mjc5ODA5MTY3NTciLCJhcHBsaWNhdGlvbl9uYW1lIjoiWXUtR2ktT2ghICBNYXN0ZXIgRHVlbCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTVUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMlQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMVQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyIsIlBsYXlTdGF0aW9uIiwiWGJveCJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fWEJPWCIsInR5cGUiOiJQTEFZX09OX1hCT1giLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1ODAyNDk2OTMxNzMwNjM3NDEvMTU4MDI1NTk1Mzc0NjM5OTI0Mi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1ODAyNDk2OTMxNzMwNjM3NDEvMTU4MDI1NTk4MTIxNTAyMzE5NV83MjAubXA0In0=",
+      "starts_at": "2026-12-15T17:00:00+00:00",
+      "expires_at": "2027-01-21T01:00:00+00:00",
+      "sent_at": "2026-12-16T08:17:27.537Z",
+      "type": "new"
+    },
+    "1575022747086626938": {
+      "id": "1575022747086626938",
+      "config": {
+        "id": "1575022747086626938",
+        "config_version": 2,
+        "starts_at": "2026-12-16T04:00:00+00:00",
+        "expires_at": "2026-12-30T15:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://hoyo.link/GTTiyDiwP",
+          "id": "762434991303950386",
+          "name": "Genshin Impact"
+        },
+        "assets": {
+          "hero": "quests/1575022747086626938/1577193692740059267.jpg",
+          "quest_bar_hero_blurhash": "FNcNDIIId4mLZoh0iXeKoGcKaA==",
+          "quest_bar_hero": "quests/1575022747086626938/1577193649601519777.jpg",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1575022747086626938/1575056170979299388.png",
+          "game_tile_dark": "quests/1575022747086626938/1575056170979299388.png",
+          "logotype_light": "quests/1575022747086626938/1575056377385197669.png",
+          "logotype_dark": "quests/1575022747086626938/1575056359576313936.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Genshin Impact Phiên Bản 7.3",
+          "game_title": "Genshin Impact",
+          "game_publisher": "HoYoverse"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "762434991303950386"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "762434991303950386"
+                }
+              ],
+              "external_ids": [
+                "2053080068"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "762434991303950386"
+                }
+              ],
+              "external_ids": [
+                "PPSA02585_00",
+                "CUSA23681_00",
+                "CUSA23946_00",
+                "CUSA23678_00",
+                "CUSA25094_00",
+                "CUSA25133_00",
+                "PPSA02562_00",
+                "PPSA02584_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 1,
+              "sku_id": "1575022747086626939",
+              "asset": "quests/1575022747086626938/1576986052256604264.jpg",
+              "asset_video": null,
+              "messages": {
+                "name": "gói quà phần thưởng trong game",
+                "name_with_article": "gói quà phần thưởng trong game",
+                "redemption_instructions_by_platform": {
+                  "0": "mã đổi thưởng gói quà Genshin Impact, vui lòng đến giao diện đổi thưởng trên trang chủ chính thức của Genshin Impact (https://genshin.hoyoverse.com/gift), đăng nhập tài khoản game, nhập mã đổi thưởng theo gợi ý, nhận gói quà qua thư trong game."
+                }
+              },
+              "approximate_count": null,
+              "redemption_link": "https://genshin.hoyoverse.com/gift"
+            }
+          ],
+          "rewards_expire_at": "2027-01-29T15:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://hoyo.link/GTTiyDiwP",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiR2Vuc2hpbiBJbXBhY3QgUGhpw6puIELhuqNuIDcuMyIsImdhbWVfdGl0bGUiOiJHZW5zaGluIEltcGFjdCIsImdhbWVfcHVibGlzaGVyIjoiSG9Zb3ZlcnNlIiwiYXBwbGljYXRpb25faWQiOiI3NjI0MzQ5OTEzMDM5NTAzODYiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR2Vuc2hpbiBJbXBhY3QiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE2VDA0OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMzBUMTU6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjlUMTU6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc1MDIyNzQ3MDg2NjI2OTM4LzE1NzcxOTM2OTI3NDAwNTkyNjcuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-16T04:00:00+00:00",
+      "expires_at": "2027-01-29T15:59:00+00:00",
+      "sent_at": "2026-12-16T08:17:28.873Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-15T15:11:29.558Z"
+  "last_check": "2026-12-16T08:17:29.976Z"
 }

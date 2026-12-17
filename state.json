@@ -3201,7 +3201,105 @@
       "expires_at": "2027-01-29T15:59:00+00:00",
       "sent_at": "2026-12-16T08:17:28.873Z",
       "type": "new"
+    },
+    "1582590341968822314": {
+      "id": "1582590341968822314",
+      "config": {
+        "id": "1582590341968822314",
+        "config_version": 2,
+        "starts_at": "2026-12-17T04:00:00+00:00",
+        "expires_at": "2026-12-31T04:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://akendfield.gryphline.com/d27t/V1D7DPQ2",
+          "id": "1461154307171811401",
+          "name": "Arknights: Endfield"
+        },
+        "assets": {
+          "hero": "quests/1582590341968822314/1582602758756765706.jpg",
+          "hero_video": "quests/1582590341968822314/1582602818941095946_720.mp4",
+          "quest_bar_hero_blurhash": "qQcKCoL46U1pdVdnCYFmYKk=",
+          "quest_bar_hero": "quests/1582590341968822314/1582602758756765706.jpg",
+          "quest_bar_hero_video": "quests/1582590341968822314/1582602784392355940_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1534395181334270063/1534399094129295400.jpg",
+          "game_tile_dark": "quests/1534395181334270063/1534399094129295400.jpg",
+          "logotype_light": "quests/1534395181334270063/1534399093877637151.png",
+          "logotype_dark": "quests/1534395181334270063/1534399093881704558.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Get Mimino For Free",
+          "game_title": "Arknights: Endfield",
+          "game_publisher": "GRYPHLINE"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1461154307171811401"
+                }
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1461154307171811401"
+                }
+              ],
+              "external_ids": [
+                "PPSA18538_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-30T04:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://akendfield.gryphline.com/d27t/V1D7DPQ2",
+          "button_label": "Phát Ngay",
+          "subtitle": "Play Arknights: Endfield for 15 minutes and get Mimino for free!"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiR2V0IE1pbWlubyBGb3IgRnJlZSIsImdhbWVfdGl0bGUiOiJBcmtuaWdodHM6IEVuZGZpZWxkIiwiZ2FtZV9wdWJsaXNoZXIiOiJHUllQSExJTkUiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NjExNTQzMDcxNzE4MTE0MDEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiQXJrbmlnaHRzOiBFbmRmaWVsZCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTdUMDQ6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0zMVQwNDowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMFQwNDowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU4MjU5MDM0MTk2ODgyMjMxNC8xNTgyNjAyNzU4NzU2NzY1NzA2LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU4MjU5MDM0MTk2ODgyMjMxNC8xNTgyNjAyODE4OTQxMDk1OTQ2XzcyMC5tcDQifQ==",
+      "starts_at": "2026-12-17T04:00:00+00:00",
+      "expires_at": "2027-01-30T04:00:00+00:00",
+      "sent_at": "2026-12-17T09:05:43.642Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-17T01:40:11.964Z"
+  "last_check": "2026-12-17T09:05:44.745Z"
 }

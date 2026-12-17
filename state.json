@@ -3408,7 +3408,117 @@
       "expires_at": "2027-01-30T01:00:00+00:00",
       "sent_at": "2026-12-17T17:28:33.578Z",
       "type": "new"
+    },
+    "1580333474475409611": {
+      "id": "1580333474475409611",
+      "config": {
+        "id": "1580333474475409611",
+        "config_version": 2,
+        "starts_at": "2026-12-17T19:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464624913;dc_trk_aid=659286058;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+          "id": "1515195453799665706",
+          "name": "Stranger Than Heaven"
+        },
+        "assets": {
+          "hero": "quests/1580333474475409611/1580438191373295720.jpg",
+          "hero_video": "quests/1580333474475409611/1580336282679124181_720.mp4",
+          "quest_bar_hero_blurhash": "EmkGPI53Nbo/xoZrp22/nPe7eA==",
+          "quest_bar_hero": "quests/1580333474475409611/1580438098930696203.jpg",
+          "quest_bar_hero_video": "quests/1580333474475409611/1580715703345094686_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1580333474475409611/1580715606733492294.png",
+          "game_tile_dark": "quests/1580333474475409611/1580715606733492294.png",
+          "logotype_light": "quests/1580333474475409611/1580715657698480209.png",
+          "logotype_dark": "quests/1580333474475409611/1580333624681824398.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "STRANGER THAN HEAVEN Prologue Demo",
+          "game_title": "STRANGER THAN HEAVEN",
+          "game_publisher": "SEGA"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1515195453799665706"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1515195453799665706"
+                }
+              ],
+              "external_ids": [
+                "2136353927",
+                "2083038530"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1515195453799665706"
+                }
+              ],
+              "external_ids": [
+                "PPSA34972_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464624913;dc_trk_aid=659286058;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+          "button_label": "Chơi miễn phí ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiU1RSQU5HRVIgVEhBTiBIRUFWRU4gUHJvbG9ndWUgRGVtbyIsImdhbWVfdGl0bGUiOiJTVFJBTkdFUiBUSEFOIEhFQVZFTiIsImdhbWVfcHVibGlzaGVyIjoiU0VHQSIsImFwcGxpY2F0aW9uX2lkIjoiMTUxNTE5NTQ1Mzc5OTY2NTcwNiIsImFwcGxpY2F0aW9uX25hbWUiOiJTdHJhbmdlciBUaGFuIEhlYXZlbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTdUMTk6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMVQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTgwMzMzNDc0NDc1NDA5NjExLzE1ODA0MzgxOTEzNzMyOTU3MjAuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTgwMzMzNDc0NDc1NDA5NjExLzE1ODAzMzYyODI2NzkxMjQxODFfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-17T19:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-17T21:39:39.771Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-17T17:28:35.910Z"
+  "last_check": "2026-12-17T21:39:40.875Z"
 }

@@ -3511,7 +3511,177 @@
       "expires_at": "2027-01-31T01:00:00+00:00",
       "sent_at": "2026-12-18T11:49:49.600Z",
       "type": "new"
+    },
+    "1570910455390666793": {
+      "id": "1570910455390666793",
+      "config": {
+        "id": "1570910455390666793",
+        "config_version": 2,
+        "starts_at": "2026-12-18T18:00:00+00:00",
+        "expires_at": "2026-12-28T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.roblox.com/games/113450637321433/Build-A-Bakery-Testing?gsrbx=1&ad_name=ECXE4615",
+          "id": "363445589247131668",
+          "name": "Roblox"
+        },
+        "assets": {
+          "hero": "quests/1570910455390666793/1582446734804783216.jpg",
+          "hero_video": "quests/1570910455390666793/1582446832460636251_720.mp4",
+          "quest_bar_hero_blurhash": "GToKGohHpWl/aneHDIr3apc=",
+          "quest_bar_hero": "quests/1570910455390666793/1582446734804783216.jpg",
+          "quest_bar_hero_video": "quests/1570910455390666793/1582446832460636251_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
+          "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
+          "logotype_light": "quests/1570910455390666793/1582447182827753642.png",
+          "logotype_dark": "quests/1570910455390666793/1582447182827753642.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Build a Bakery",
+          "game_title": "Build a Bakery on Roblox",
+          "game_publisher": "ROBLOX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "363445589247131668"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.roblox.com/games/113450637321433/Build-A-Bakery-Testing?gsrbx=1&ad_name=ECXE4615",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiQnVpbGQgYSBCYWtlcnkiLCJnYW1lX3RpdGxlIjoiQnVpbGQgYSBCYWtlcnkgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE4VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMjhUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcwOTEwNDU1MzkwNjY2NzkzLzE1ODI0NDY3MzQ4MDQ3ODMyMTYuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTcwOTEwNDU1MzkwNjY2NzkzLzE1ODI0NDY4MzI0NjA2MzYyNTFfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-18T18:00:00+00:00",
+      "expires_at": "2027-01-27T01:00:00+00:00",
+      "sent_at": "2026-12-18T21:27:58.444Z",
+      "type": "new"
+    },
+    "1582400868802756688": {
+      "id": "1582400868802756688",
+      "config": {
+        "id": "1582400868802756688",
+        "config_version": 2,
+        "starts_at": "2026-12-18T18:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://invokers.onelink.me/zC3P/8hu3mkru",
+          "id": "1547021075949293579",
+          "name": "Invokers: Titan Legacy"
+        },
+        "assets": {
+          "hero": "quests/1582400868802756688/1582719494655320246.jpg",
+          "hero_video": "quests/1582400868802756688/1582719425629524070.mp4",
+          "quest_bar_hero_blurhash": "UCgKHIQHZ4iKeIeGeIgHdEKiBg==",
+          "quest_bar_hero": "quests/1582400868802756688/1582719361175523368.jpg",
+          "quest_bar_hero_video": "quests/1582400868802756688/1582719425629524070.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1582400868802756688/1582719215557939280.png",
+          "game_tile_dark": "quests/1582400868802756688/1582719215557939280.png",
+          "logotype_light": "quests/1582400868802756688/1582719214500712448.png",
+          "logotype_dark": "quests/1582400868802756688/1582719216904175718.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Invokers: Titan Legacy",
+          "game_title": "Invokers: Titan Legacy",
+          "game_publisher": "HitZone"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1547021075949293579"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://invokers.onelink.me/zC3P/8hu3mkru",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiSW52b2tlcnM6IFRpdGFuIExlZ2FjeSIsImdhbWVfdGl0bGUiOiJJbnZva2VyczogVGl0YW4gTGVnYWN5IiwiZ2FtZV9wdWJsaXNoZXIiOiJIaXRab25lIiwiYXBwbGljYXRpb25faWQiOiIxNTQ3MDIxMDc1OTQ5MjkzNTc5IiwiYXBwbGljYXRpb25fbmFtZSI6Ikludm9rZXJzOiBUaXRhbiBMZWdhY3kiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE4VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6ODQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTgyNDAwODY4ODAyNzU2Njg4LzE1ODI3MTk0OTQ2NTUzMjAyNDYuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTgyNDAwODY4ODAyNzU2Njg4LzE1ODI3MTk0MjU2Mjk1MjQwNzAubXA0In0=",
+      "starts_at": "2026-12-18T18:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-18T21:27:59.643Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-18T17:10:46.542Z"
+  "last_check": "2026-12-18T21:28:00.746Z"
 }

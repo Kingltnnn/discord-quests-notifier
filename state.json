@@ -101,103 +101,6 @@
       "sent_at": "2026-11-11T03:56:54.830Z",
       "type": "new"
     },
-    "1569637063341379687": {
-      "id": "1569637063341379687",
-      "config": {
-        "id": "1569637063341379687",
-        "config_version": 2,
-        "starts_at": "2026-11-13T04:00:00+00:00",
-        "expires_at": "2026-11-25T04:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://akendfield.gryphline.com/d27t/V1D6DPQ",
-          "id": "1461154307171811401",
-          "name": "Arknights: Endfield"
-        },
-        "assets": {
-          "hero": "quests/1569637063341379687/1569643143224107038.jpg",
-          "hero_video": "quests/1569637063341379687/1569643329187221504_720.mp4",
-          "quest_bar_hero_blurhash": "aggOGoJ/2KV4pYWXf7r4tow=",
-          "quest_bar_hero": "quests/1569637063341379687/1569643143224107038.jpg",
-          "quest_bar_hero_video": "quests/1569637063341379687/1569643168603971665_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1534395181334270063/1534399094129295400.jpg",
-          "game_tile_dark": "quests/1534395181334270063/1534399094129295400.jpg",
-          "logotype_light": "quests/1534395181334270063/1534399093877637151.png",
-          "logotype_dark": "quests/1534395181334270063/1534399093881704558.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "New Operator: Argent Flow",
-          "game_title": "Arknights: Endfield",
-          "game_publisher": "GRYPHLINE"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1461154307171811401"
-                }
-              ]
-            },
-            "PLAY_ON_PLAYSTATION": {
-              "type": "PLAY_ON_PLAYSTATION",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "1461154307171811401"
-                }
-              ],
-              "external_ids": [
-                "PPSA18538_00"
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-25T04:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://akendfield.gryphline.com/d27t/V1D6DPQ",
-          "button_label": "Phát Ngay"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTmV3IE9wZXJhdG9yOiBBcmdlbnQgRmxvdyIsImdhbWVfdGl0bGUiOiJBcmtuaWdodHM6IEVuZGZpZWxkIiwiZ2FtZV9wdWJsaXNoZXIiOiJHUllQSExJTkUiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NjExNTQzMDcxNzE4MTE0MDEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiQXJrbmlnaHRzOiBFbmRmaWVsZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMTNUMDQ6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0yNVQwNDowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0yNVQwNDowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2OTYzNzA2MzM0MTM3OTY4Ny8xNTY5NjQzMTQzMjI0MTA3MDM4LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2OTYzNzA2MzM0MTM3OTY4Ny8xNTY5NjQzMzI5MTg3MjIxNTA0XzcyMC5tcDQifQ==",
-      "starts_at": "2026-11-13T04:00:00+00:00",
-      "expires_at": "2026-12-25T04:00:00+00:00",
-      "sent_at": "2026-11-13T13:41:55.628Z",
-      "type": "new"
-    },
     "1570911530306773063": {
       "id": "1570911530306773063",
       "config": {
@@ -3262,11 +3165,11 @@
           "name": "Where Winds Meet"
         },
         "assets": {
-          "hero": "quests/1560194167760494653/1580144614608867370.jpg",
-          "hero_video": "quests/1560194167760494653/1580144673425727538_720.mp4",
-          "quest_bar_hero_blurhash": "2BcOFIQHiXiPd4h5dm94cIkGdw==",
-          "quest_bar_hero": "quests/1560194167760494653/1580144316670550206.jpg",
-          "quest_bar_hero_video": "quests/1560194167760494653/1580144469569839104_720.mp4",
+          "hero": "quests/1560194167760494653/1586061594201297148.jpg",
+          "hero_video": "quests/1560194167760494653/1586061745221280004_720.mp4",
+          "quest_bar_hero_blurhash": "j/cJDIDys4d8eHiKmHsMc9FABw==",
+          "quest_bar_hero": "quests/1560194167760494653/1586061619388223508.jpg",
+          "quest_bar_hero_video": "quests/1560194167760494653/1586061780223008869_720.mp4",
           "game_tile": "PLACEHOLDER",
           "logotype": "PLACEHOLDER",
           "game_tile_light": "quests/1527502945875263548/1527507273658667068.png",
@@ -3279,7 +3182,7 @@
           "secondary": "#000000"
         },
         "messages": {
-          "quest_name": "Anniversary | Claim over $150 in rewards",
+          "quest_name": "Beyond | Jiangnan Expansion",
           "game_title": "Where Winds Meet",
           "game_publisher": "NETEASE"
         },
@@ -3350,12 +3253,12 @@
           "button_label": "Phát Ngay"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQW5uaXZlcnNhcnkgfCBDbGFpbSBvdmVyICQxNTAgaW4gcmV3YXJkcyIsImdhbWVfdGl0bGUiOiJXaGVyZSBXaW5kcyBNZWV0IiwiZ2FtZV9wdWJsaXNoZXIiOiJORVRFQVNFIiwiYXBwbGljYXRpb25faWQiOiIxNDM3NTA5NjYyMzAzMDU5OTk4IiwiYXBwbGljYXRpb25fbmFtZSI6IldoZXJlIFdpbmRzIE1lZXQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTE5VDA4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsNDRdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTYwMTk0MTY3NzYwNDk0NjUzLzE1ODAxNDQ2MTQ2MDg4NjczNzAuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTYwMTk0MTY3NzYwNDk0NjUzLzE1ODAxNDQ2NzM0MjU3Mjc1MzhfNzIwLm1wNCJ9",
+      "hash": "eyJxdWVzdF9uYW1lIjoiQmV5b25kIHwgSmlhbmduYW4gRXhwYW5zaW9uIiwiZ2FtZV90aXRsZSI6IldoZXJlIFdpbmRzIE1lZXQiLCJnYW1lX3B1Ymxpc2hlciI6Ik5FVEVBU0UiLCJhcHBsaWNhdGlvbl9pZCI6IjE0Mzc1MDk2NjIzMDMwNTk5OTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiV2hlcmUgV2luZHMgTWVldCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTlUMDg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6WyJQQyIsIlBsYXlTdGF0aW9uIiwiWGJveCJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fWEJPWCIsInR5cGUiOiJQTEFZX09OX1hCT1giLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjAxOTQxNjc3NjA0OTQ2NTMvMTU4NjA2MTU5NDIwMTI5NzE0OC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NjAxOTQxNjc3NjA0OTQ2NTMvMTU4NjA2MTc0NTIyMTI4MDAwNF83MjAubXA0In0=",
       "starts_at": "2026-12-19T08:00:00+00:00",
       "expires_at": "2027-01-01T07:59:00+00:00",
       "sent_at": "2026-12-19T11:16:38.354Z",
       "type": "updated",
-      "updated_at": "2026-12-20T20:57:31.833Z"
+      "updated_at": "2026-12-25T18:08:59.914Z"
     },
     "1582243620306690138": {
       "id": "1582243620306690138",
@@ -3464,5 +3367,5 @@
       "type": "new"
     }
   },
-  "last_check": "2026-12-25T09:43:07.729Z"
+  "last_check": "2026-12-25T18:09:01.018Z"
 }
